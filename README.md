@@ -19,7 +19,6 @@
 
 <!-- 下面的表格由 update.py 自动生成，要增减项目请改 projects.txt -->
 <!-- projects:start -->
-
 <table align="left">
 <tr>
 <td width="385" valign="top">
