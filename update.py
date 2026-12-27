@@ -76,26 +76,19 @@ def width(number):
     return sum({".": 0.31, "k": 0.56}.get(letter, 0.62) for letter in number)
 
 
-def draw(numbers, widths, phone):
-    """Draw "217k stars  14.2k forks" with every part at a fixed place, so the rows line up.
+def draw(numbers, widths, size, space, gap):
+    """Draw a star, its number, a fork and its number at fixed places, so the rows line up.
 
     A README cannot push text to the right edge of a cell, but it can do that with a picture.
-    Phones have no room for the words, so they get GitHub's star and fork icons instead.
     """
-    size, gap = (12, 5) if phone else (14, 14)
-    parts, x = [], 0 if phone else 2
-    for number, room, word, icon in zip(numbers, widths, ("stars", "forks"), (STAR, FORK)):
-        if phone:
-            parts.append(f'<path transform="translate({x:.1f} 4) scale(.75)" d="{icon}"/>')
-            x += 14
-        x += room * size
+    parts, x = [], 0
+    for number, room, icon in zip(numbers, widths, (STAR, FORK)):
+        parts.append(f'<path transform="translate({x:.1f} {16 - size}) scale({size / 16})" d="{icon}"/>')
+        x += size + space + room * size
         parts.append(f'<text x="{x:.1f}" y="15" text-anchor="end">{number}</text>')
-        if not phone:
-            parts.append(f'<text x="{x + 4:.1f}" y="15">{word[:-1] if number == "1" else word}</text>')
-            x += 39
         x += gap
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{x - gap:.0f}" height="20" fill="{COLOR}" font-size="{size}" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{x - gap + 0.5:.0f}" height="20" fill="{COLOR}" font-size="{size}" '
         'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" '
         f'style="font-variant-numeric:tabular-nums">{"".join(parts)}</svg>\n'
     )
@@ -109,8 +102,8 @@ def cell(title, rows, numbers, height):
     lines = []
     for (repo, label), (stars, forks) in zip(rows, counts):
         name = repo.replace("/", "-")
-        (STATS / f"{name}.svg").write_text(draw((stars, forks), widths, phone=False), "utf-8")
-        (STATS / f"{name}-phone.svg").write_text(draw((stars, forks), widths, phone=True), "utf-8")
+        (STATS / f"{name}.svg").write_text(draw((stars, forks), widths, size=14, space=5, gap=16), "utf-8")
+        (STATS / f"{name}-phone.svg").write_text(draw((stars, forks), widths, size=12, space=2, gap=5), "utf-8")
         lines.append(
             f'<picture><source media="(max-width: 560px)" srcset="{RAW}{name}-phone.svg">'
             f'<img align="right" src="{RAW}{name}.svg" alt="{stars} stars, {forks} forks"></picture>'
