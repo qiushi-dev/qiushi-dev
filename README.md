@@ -25,13 +25,13 @@
 
 **Contributions**
 
-• <a href="https://github.com/stablyai/orca">orca</a> - 217k&nbsp;stars · 14.2k&nbsp;forks<br>
-• <a href="https://github.com/harry0703/MoneyPrinterTurbo">MoneyPrinterTurbo</a> - 151k&nbsp;stars · 24.4k&nbsp;forks<br>
-• <a href="https://github.com/zhayujie/CowAgent">CowAgent</a> - 48.5k&nbsp;stars · 10.5k&nbsp;forks<br>
-• <a href="https://github.com/react-hook-form/react-hook-form">react-hook-form</a> - 45k&nbsp;stars · 2.6k&nbsp;forks<br>
-• <a href="https://github.com/sequelize/sequelize">sequelize</a> - 30.4k&nbsp;stars · 4.4k&nbsp;forks<br>
-• <a href="https://github.com/getpaseo/paseo">paseo</a> - 29k&nbsp;stars · 3.6k&nbsp;forks<br>
-• <a href="https://github.com/Automattic/mongoose">mongoose</a> - 27.4k&nbsp;stars · 4.2k&nbsp;forks
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/stablyai-orca-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/stablyai-orca.svg" alt="217k stars, 14.2k forks"></picture>•&nbsp;<a href="https://github.com/stablyai/orca">orca</a><br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/harry0703-MoneyPrinterTurbo-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/harry0703-MoneyPrinterTurbo.svg" alt="151k stars, 24.4k forks"></picture>•&nbsp;<a href="https://github.com/harry0703/MoneyPrinterTurbo">MoneyPrinterTurbo</a><br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/zhayujie-CowAgent-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/zhayujie-CowAgent.svg" alt="48.5k stars, 10.5k forks"></picture>•&nbsp;<a href="https://github.com/zhayujie/CowAgent">CowAgent</a><br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/react-hook-form-react-hook-form-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/react-hook-form-react-hook-form.svg" alt="45k stars, 2.6k forks"></picture>•&nbsp;<a href="https://github.com/react-hook-form/react-hook-form">react-hook-form</a><br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/sequelize-sequelize-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/sequelize-sequelize.svg" alt="30.4k stars, 4.4k forks"></picture>•&nbsp;<a href="https://github.com/sequelize/sequelize">sequelize</a><br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/getpaseo-paseo-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/getpaseo-paseo.svg" alt="29k stars, 3.6k forks"></picture>•&nbsp;<a href="https://github.com/getpaseo/paseo">paseo</a><br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/Automattic-mongoose-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/Automattic-mongoose.svg" alt="27.4k stars, 4.2k forks"></picture>•&nbsp;<a href="https://github.com/Automattic/mongoose">mongoose</a>
 
 </td>
 </tr>
@@ -43,10 +43,10 @@
 
 **My projects**
 
-• <a href="https://github.com/qiushi-dev/openclaw-memory-knowledge-management">openclaw-memory</a> - 128&nbsp;stars · 9&nbsp;forks<br>
-• <a href="https://github.com/qiushi-dev/openclaw-trajectory-toolkit">openclaw-trajectory</a> - 3&nbsp;stars · 0&nbsp;forks<br>
-• <a href="https://github.com/qiushi-dev/dsh-session-nexus">dsh-session-nexus</a> - 2&nbsp;stars · 0&nbsp;forks<br>
-• <a href="https://github.com/qiushi-dev/awesome-gpt-6.3-astra">awesome-gpt-6.3-astra</a> - 2&nbsp;stars · 0&nbsp;forks<br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/qiushi-dev-openclaw-memory-knowledge-management-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/qiushi-dev-openclaw-memory-knowledge-management.svg" alt="128 stars, 9 forks"></picture>•&nbsp;<a href="https://github.com/qiushi-dev/openclaw-memory-knowledge-management">openclaw-memory</a><br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/qiushi-dev-openclaw-trajectory-toolkit-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/qiushi-dev-openclaw-trajectory-toolkit.svg" alt="3 stars, 0 forks"></picture>•&nbsp;<a href="https://github.com/qiushi-dev/openclaw-trajectory-toolkit">openclaw-trajectory</a><br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/qiushi-dev-dsh-session-nexus-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/qiushi-dev-dsh-session-nexus.svg" alt="2 stars, 0 forks"></picture>•&nbsp;<a href="https://github.com/qiushi-dev/dsh-session-nexus">dsh-session-nexus</a><br>
+<picture><source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/qiushi-dev-awesome-gpt-6.3-astra-phone.svg"><img align="right" src="https://raw.githubusercontent.com/qiushi-dev/qiushi-dev/main/stats/qiushi-dev-awesome-gpt-6.3-astra.svg" alt="2 stars, 0 forks"></picture>•&nbsp;<a href="https://github.com/qiushi-dev/awesome-gpt-6.3-astra">awesome-gpt-6.3-astra</a><br>
 &nbsp;<br>
 &nbsp;<br>
 &nbsp;

@@ -23,9 +23,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Commit if a number changed
         run: |
-          git diff --quiet && exit 0
+          git add -A README.md stats
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update stars and forks"
+          git commit -m "Update stars and forks"
           git pull --rebase
           git push
