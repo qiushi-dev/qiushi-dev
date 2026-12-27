@@ -1,0 +1,18 @@
+# 项目：每行一个仓库，顺序就是显示顺序。
+# 想换个显示名字，就在后面写 = 名字
+# 方括号里是栏目标题，第一栏在左，第二栏在右。
+
+[Contributions]
+stablyai/orca
+harry0703/MoneyPrinterTurbo
+zhayujie/CowAgent
+react-hook-form/react-hook-form
+sequelize/sequelize
+getpaseo/paseo
+Automattic/mongoose
+
+[My projects]
+qiushi-dev/openclaw-memory-knowledge-management = openclaw-memory
+qiushi-dev/openclaw-trajectory-toolkit = openclaw-trajectory
+qiushi-dev/dsh-session-nexus
+qiushi-dev/awesome-gpt-6.3-astra
