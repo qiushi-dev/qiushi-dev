@@ -5,6 +5,7 @@
 [Contributions]
 stablyai/orca
 harry0703/MoneyPrinterTurbo
+nestjs/nest = NestJS
 zhayujie/CowAgent
 react-hook-form/react-hook-form
 sequelize/sequelize
