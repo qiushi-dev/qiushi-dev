@@ -4,13 +4,16 @@
 
 [Contributions]
 stablyai/orca
+farion1231/cc-switch
 harry0703/MoneyPrinterTurbo
 nestjs/nest = NestJS
+chartjs/Chart.js
 usememos/memos
 zhayujie/CowAgent
 react-hook-form/react-hook-form
 sequelize/sequelize
 getpaseo/paseo
+recharts/recharts
 Automattic/mongoose
 
 [My projects]
